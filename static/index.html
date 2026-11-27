@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="UTF-8"><title>Мои привычки</title></head>
+<body>
+  <p>Пользователь: <b id="username"></b> | <button id="logout-btn">Выйти</button></p>
+  <h2>Мои привычки</h2>
+
+  <form id="habit-form">
+    <input name="title" placeholder="Название привычки" required>
+    <input name="target_days" type="number" value="21" min="1" style="width: 60px;"> дн.
+    <button type="submit">Добавить</button>
+  </form>
+
+  <p id="msg"></p>
+  <ul id="habit-list"></ul>
+
+  <script src="/app.js"></script>
+</body>
+</html>
